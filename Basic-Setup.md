@@ -9,7 +9,7 @@ The first thing you should know is that the PZEM004T will not report data unless
 
 Wire up your unit like this:
 
-![Basic Wireing]([[images/basicWiring.jpg]])
+![Basic Wireing Image]([[https://i.imgur.com/YgjCAAq.jpg]])
 
 ## Connecting to Arduino:
 

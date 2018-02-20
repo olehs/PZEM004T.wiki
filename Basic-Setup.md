@@ -33,13 +33,18 @@ If your Arduino is 3.3V you have 2 choices.
 
 2) I have not tested this, but [This Page](https://github.com/kmaximv/Wi-Fi-Sensor/wiki/PZEM-004T-Energy-monitor) suggested that you can replace the R17 resistor (located just below the serial port) with a 510 Ohm resistor and that allows the PZEM004T to function using 3.3V natively. 
 
-### Main power:
+## Connecting to Main power:
 
 This is the scary part because we are operating with currents that are potentially dangerous. 
 
-Voltage Measurement: Look at the drawing above again, you will need to wire the 2 right terminals directly to the AC source. Not in line with any equipment you wish to measure, directly to the power source. 
+### Voltage Measurement: 
 
-Current Measurement: Attach the coil to the 2 left terminals. The coil is used to measure how much amperage is passing through a SINGLE wire. For example, a lamp cord in the US will have minimum 2 wires in it, a blue and a brown. If you want to measure how much amperage the lamp draws you would pass the brown wire through the coil. The blue wire must stay outside the coil.
+Look at the drawing above again, you will need to wire the 2 right terminals directly to the AC source. Not in line with any equipment you wish to measure, directly to the power source. 
 
-Tip. If you are using a 3.3V Arduino power with USB i.e. HUZZAH ESP8266 from Adafruit, you can power the data side using the USB 5V, even though the board is 3.3V. 
+### Current Measurement: 
+
+Attach the coil to the 2 left terminals. The coil is used to measure how much amperage is passing through a SINGLE wire. For example, a lamp cord in the US will have minimum 2 wires in it, a blue and a brown. If you want to measure how much amperage the lamp draws you would pass the brown wire through the coil. The blue wire must stay outside the coil.
+
+## Tips:
+Tip. If you are using a 3.3V Arduino power with USB i.e. HUZZAH ESP8266 from Adafruit, you can power the data side using the USB 5V, even though the board is 3.3V. You should still protect your receive pin using a voltage divider.  
 

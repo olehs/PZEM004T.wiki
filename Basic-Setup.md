@@ -6,7 +6,7 @@
 Most of us are comfortable wiring up breadboards using low voltages and currents. But most of us buy the PZEM004T
 because it lets us access information about our AC mains running at 110V or 230V. 
 
-The first thing you should know is that the PZEM004T will not report data unless it is connected to power on both sides. That means GND and 5V DC on the data side and 80V-260V AC on the measuring side. I did not want to play around with an open circuit to main while testing, so it took me a full day of testing different boards and serial configurations before i figured out that i needed to hook it up to an outlet, after that it was easy.
+The first thing you should know is that the PZEM004T will return "-1" to everything unless it is connected to power on both sides. That means GND and 5V DC on the data side and 80V-260V AC on the measuring side. I did not want to play around with an open circuit to main while testing, so it took me a full day of testing different boards and serial configurations before i figured out that i needed to hook it up to an outlet, after that it was easy.
 
 Wire up your unit like this:
 

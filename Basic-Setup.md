@@ -1,4 +1,5 @@
-# Here is a short guide on how to get up and running.
+
+# A short guide on how to get up and running.
 
 ## Wiring:
 
@@ -9,7 +10,7 @@ The first thing you should know is that the PZEM004T will not report data unless
 
 Wire up your unit like this:
 
-![Basic Wireing Image]([[https://i.imgur.com/YgjCAAq.jpg]])
+![WiringImage](https://i.imgur.com/YgjCAAq.jpg)
 
 ## Connecting to Arduino:
 

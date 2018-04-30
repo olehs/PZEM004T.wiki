@@ -43,7 +43,7 @@ Look at the drawing above again. You will need to wire the 2 terminals on the ri
 
 ### Current Measurement: 
 
-Attach the coil to the 2 terminals on the left side of the board. The CT (Current Transformer) is used to measure how much current is passing through a SINGLE wire. For example, a lamp cord in the US will have a minimum of 2 wires in it. If you want to measure how much current the lamp draws, you pass ONE wire through the coil. The other wire MUST stay outside the coil.
+Attach the coil to the 2 terminals on the left side of the board. The CT (Current Transformer) is used to measure how much current is passing through a SINGLE wire. For example, a lamp cord in the US will have a minimum of 2 wires in it. If you want to measure how much current the lamp draws, you pass ONE wire through the CT. The other wire MUST stay outside the CT.
 
 ## Tips:
 Tip. If you are using a 3.3V Arduino power with USB e.g. HUZZAH ESP8266 from Adafruit, you can power the data side using the USB 5V, even though the board is 3.3V. You should still protect your receive pin with a voltage divider.  

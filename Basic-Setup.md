@@ -35,7 +35,7 @@ If your Arduino is 3.3V you have 2 choices.
 
 ## Connecting to Main power:
 
-This is the scary part because we are operating with voltagess that are potentially lethal. 
+This is the scary part because we are operating with voltages that are potentially lethal. 
 
 ### Voltage Measurement: 
 

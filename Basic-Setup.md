@@ -4,9 +4,9 @@
 ## Wiring:
 
 Most of us are comfortable wiring up breadboards using low voltages and currents. But most of us buy the PZEM004T
-because it lets us access information about our AC mains running at 110V or 230V. 
+because it lets us access information about our AC mains running at 120V or 230V. 
 
-The first thing you should know is that the PZEM004T will return "-1" to everything unless it is connected to power on both sides. That means GND and 5V DC on the data side and 80V-260V AC on the measuring side. I did not want to play around with an open circuit to main while testing, so it took me a full day of testing different boards and serial configurations before i figured out that i needed to hook it up to an outlet, after that it was easy.
+The first thing you should know is that the PZEM004T will return "-1" to everything unless it is connected to power on both sides. That means GND and 5V DC on the data side and 80V-260V AC on the measuring side. I did not want to play around with an open circuit to the mains while testing, so it took me a full day of testing different boards and serial configurations before i figured out i needed to hook it up to an outlet, after that it was easy.
 
 Wire up your unit like this:
 
@@ -29,13 +29,13 @@ If your Arduino is 5V you are in luck. All you have to do is connect the red wir
 
 If your Arduino is 3.3V you have 2 choices. 
 
-1) Power the data side with an external 5V power supply and (if needed) use a logic converter to gear down the serial signaling voltage.
+1) Power the data side with an external 5V power supply and (if needed) use a logic converter to shift the serial signal voltage.
 
-2) I have not tested this, but [This Page](https://github.com/kmaximv/Wi-Fi-Sensor/wiki/PZEM-004T-Energy-monitor) suggested that you can replace the R17 resistor (located just below the serial port) with a 510 Ohm resistor and that allows the PZEM004T to function using 3.3V natively. 
+2) I have not tested this, but [This Page](https://github.com/kmaximv/Wi-Fi-Sensor/wiki/PZEM-004T-Energy-monitor) suggests you can replace the R17 resistor (located just below the serial port) with a 510 Ohm resistor and that allows the PZEM004T to function using 3.3V natively. 
 
 ## Connecting to Main power:
 
-This is the scary part because we are operating with currents that are potentially dangerous. 
+This is the scary part because we are operating with voltagess that are potentially lethal. 
 
 ### Voltage Measurement: 
 
@@ -43,8 +43,8 @@ Look at the drawing above again, you will need to wire the 2 right terminals dir
 
 ### Current Measurement: 
 
-Attach the coil to the 2 left terminals. The coil is used to measure how much amperage is passing through a SINGLE wire. For example, a lamp cord in the US will have minimum 2 wires in it, a blue and a brown. If you want to measure how much amperage the lamp draws you would pass the brown wire through the coil. The blue wire must stay outside the coil.
+Attach the coil to the 2 left terminals. The coil is used to measure how much current is passing through a SINGLE wire. For example, a lamp cord in the US will have minimum of 2 wires in it. If you want to measure how much current the lamp draws, you pass ONE wire through the coil. The other wire must stay outside the coil.
 
 ## Tips:
-Tip. If you are using a 3.3V Arduino power with USB i.e. HUZZAH ESP8266 from Adafruit, you can power the data side using the USB 5V, even though the board is 3.3V. You should still protect your receive pin using a voltage divider.  
+Tip. If you are using a 3.3V Arduino power with USB e.g. HUZZAH ESP8266 from Adafruit, you can power the data side using the USB 5V, even though the board is 3.3V. You should still protect your receive pin with a voltage divider.  
 

@@ -39,11 +39,11 @@ This is the scary part because we are working with voltages that are potentially
 
 ### Voltage Measurement: 
 
-Look at the drawing above again, you will need to wire the 2 right terminals directly to the AC source. Not in line with any equipment you wish to measure, directly to the power source. 
+Look at the drawing above again. You will need to wire the 2 terminals on the right side of the board directly to the AC source. Not in line with any equipment you wish to measure, directly to the power source. 
 
 ### Current Measurement: 
 
-Attach the coil to the 2 left terminals. The coil is used to measure how much current is passing through a SINGLE wire. For example, a lamp cord in the US will have minimum of 2 wires in it. If you want to measure how much current the lamp draws, you pass ONE wire through the coil. The other wire must stay outside the coil.
+Attach the coil to the 2 terminals on the left side of the board. The CT (Current Transformer) is used to measure how much current is passing through a SINGLE wire. For example, a lamp cord in the US will have a minimum of 2 wires in it. If you want to measure how much current the lamp draws, you pass ONE wire through the coil. The other wire MUST stay outside the coil.
 
 ## Tips:
 Tip. If you are using a 3.3V Arduino power with USB e.g. HUZZAH ESP8266 from Adafruit, you can power the data side using the USB 5V, even though the board is 3.3V. You should still protect your receive pin with a voltage divider.  

@@ -31,7 +31,7 @@ If your Arduino is 3.3V you have 2 choices.
 
 1) Power the data side with an external 5V power supply and (if needed) use a logic converter to shift the serial signal voltage.
 
-2) I have not tested this, but [This Page](https://github.com/kmaximv/Wi-Fi-Sensor/wiki/PZEM-004T-Energy-monitor) suggests you can replace R17 (resistor located just below the serial port) with a 510 Ohm resistor which enables the PZEM004T to operate at 3.3 Volts. 
+2) I have not tested this, but [This Page](https://github.com/kmaximv/Wi-Fi-Sensor/wiki/PZEM-004T-Energy-monitor) suggests you can replace R17 (resistor located just below the serial port) with a 510 Ohm resistor which enables the PZEM004T to operate at 3.3 Volts, see [this page](https://github.com/olehs/PZEM004T/wiki/Make-PZEM-3.3v-compatible) for more details.
 
 ## Connecting to Main power:
 
